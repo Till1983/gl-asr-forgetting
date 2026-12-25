@@ -1,1 +1,3 @@
-# gl-asr-forgetting
+# Galician fine-tuning and forgetting of Portuguese and Spanish
+
+The project fine-tunes Whisper on Galician speech from Mozilla Common Voice and measures what the model loses on its two nearest neighbours, Portuguese and Spanish. It then compares two ways of protecting them: EWC, which anchors each weight in proportion to its Fisher information, and L2-SP, which anchors all weights equally to their pre-trained values.
